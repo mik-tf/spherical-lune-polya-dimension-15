@@ -1,0 +1,10 @@
+=== Paired Controls and Exact Single-Target Sabotage Suite ===
+[CONTROL 1] d=15 Dirichlet polynomial certificate PASSES
+[CONTROL 2] d=16 dimension-break enclosure and cluster-16 failure PASSES
+[SABOTAGE 1] Applying Dirichlet poly cert to d=16 REJECTED (minP=-6.279e+27, minT=-1.255e+57)
+[SABOTAGE 2] Perturbing lo_15 above b0(15) (3 > 2.8168) REJECTED by lower-bound test
+[SABOTAGE 3] Testing d=15 for k=d cluster violation REJECTED (exact bracket gives F(b0+1)/(15*b0) > F(lo15+1)/(15*hi15) > 1)
+[SABOTAGE 4] Shifting Neumann Weyl index from k-1 to k-2 at k=2 REJECTED (mu_2 = 3/4 > W(0) = 0)
+[SABOTAGE 5] Factor-pairing at out-of-range j=d (n=1, d=3) REJECTED (0 < 3)
+[SABOTAGE 6] Opening angle above alpha_*(3) (exact b = 115/100 < b0(3)) REJECTED at k=1 ([b(b+2)]^3 = 3042321849/64000000 < (6b)^2 = 4761/100)
+ALL 6/6 SABOTAGE TARGETS CLEANLY REJECTED [PASS]

@@ -1,0 +1,31 @@
+✔ [8/14] Built SphericalLunes.DimensionBreak (1.7s)
+✔ [10/14] Built SphericalLunes.Assembly (358ms)
+✔ [12/14] Built SphericalLunes (288ms)
+Build completed successfully (14 jobs).
+'SphericalLunes.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.sqrt_diff_ge_of_polys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.polyEvalInt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.polyEvalInt_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.polyEvalInt_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.polyEvalInt_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.polyEvalInt_nonneg_of_allNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.hockey_stick' depends on axioms: [propext, Quot.sound]
+'SphericalLunes.neumann_S_eq_binom' depends on axioms: [propext, Quot.sound]
+'SphericalLunes.factor_pairing' depends on axioms: [propext, Quot.sound]
+'SphericalLunes.neumann_factor_pairing_bound' depends on axioms: [propext, Quot.sound]
+'SphericalLunes.d2_exact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.lo_lt_b0_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.dirichlet_cert_all_d3_15' depends on axioms: [propext, Quot.sound]
+'SphericalLunes.dirichlet_secant_certified_d3_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.break_cert_all_16_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_c_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_exp2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_exp25_6_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_pade_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_H_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.d32_H_at32_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.dirichlet_master_d2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.dirichlet_master_d3_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.dimension_break_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalLunes.neumann_master' depends on axioms: [propext, Quot.sound]
+LEANCHECKER_EXIT=0

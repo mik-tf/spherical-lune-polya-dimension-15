@@ -1,0 +1,5 @@
+name = "SphericalLunes"
+defaultTargets = ["SphericalLunes"]
+
+[[lean_lib]]
+name = "SphericalLunes"

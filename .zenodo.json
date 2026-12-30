@@ -1,0 +1,32 @@
+{
+  "title": "Continuous-Angle Spherical Lune Pólya Classification Through Dimension 15 and Universal Neumann Pólya",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/spherical-lune-polya-dimension-15",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>On the unit d-sphere S^d (d &gt;= 2), let L_alpha be the azimuthal spherical lune of opening angle alpha in (0, 2*pi] with b = pi/alpha &gt;= 1/2, and set F(t) = [t(t+d-1)]^(d/2) / d!. Let b_0(d) be the unique positive solution of F(b_0) = b_0 for d &gt;= 3 (with b_0(2) = 1), and alpha_*(d) = pi/b_0(d). We prove three sharp theorems: (1) for every dimension 2 &lt;= d &lt;= 15, Dirichlet Polya holds for all eigenvalues k &gt;= 1 if and only if alpha &lt;= alpha_*(d); (2) for every dimension d &gt;= 16, the first-mode threshold fails at the second cluster k = d; (3) Neumann Polya holds unconditionally for all k &gt;= 2, every dimension d &gt;= 2, and every opening angle alpha in (0, 2*pi]. Exact rational polynomial certificates, rational break enclosures, and universal Neumann factor-pairing identities are formalized in a standalone zero-sorry Lean 4.36.0 kernel and cross-checked in 60-digit arithmetic.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Polya conjecture",
+    "spherical lune",
+    "Dirichlet Laplacian",
+    "Neumann Laplacian",
+    "Weyl law",
+    "dimensional phase transition",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

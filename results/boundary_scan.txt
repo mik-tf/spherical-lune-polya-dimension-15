@@ -1,0 +1,28 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Continuous-Angle Spherical Lune Polya Classification Through Dimension 15 and Universal Neumann Polya
+Date: 2026-12-29
+Status: PASS
+
+1. Geometry and Spectral Setup (Section 2, Lemma 2.1):
+   - Dimension lower bound d >= 2: for d = 2, binom(K + d - 2, d - 2) = binom(K, 0) = 1 matches the exact azimuthal-polar multiplicity on S^2; d = 1 has no codimension-2 hinge and is excluded.
+   - Opening angle range alpha in (0, 2pi] (equivalently b = pi/alpha >= 1/2): at alpha = 2pi (b = 1/2), L_{2pi} is the slit sphere S^d \ S_+^{d-1} with two independent boundary faces and cos(m phi / 2) Neumann / sin(m phi / 2) Dirichlet modes. (Theorem 1 covers all alpha <= alpha_*(d) for 2 <= d <= 15; Theorem 3 covers all alpha in (0, 2pi] for all d >= 2; Theorem 2 establishes failure on a one-sided interval (alpha_*(d) - delta_d, alpha_*(d)] for d >= 16.)
+   - Energy t = 0: lambda_{0,1}^D = b(b+d-1) > 0, so N^D(0) = 0 = W_count(0); mu_1^N = 0 has strict count N_<^N(0) = 0 and Theorem 3 asserts mu_k^N <= W(k-1) for k >= 2 (at k = 1, W(0) = 0 = mu_1^N also holds).
+   - Equivalence of Weyl counting and eigenvalue inequalities: checked for tied eigenvalue clusters at both inclusive (Dirichlet: k <= D(t) <= F(t)/b) and strict-below (Neumann: N_<^N(Lambda) <= k - 1 at Lambda = mu_k^N, and at any Lambda > 0 taking k = N_<^N(Lambda) + 1 >= 2).
+   - Slit limit alpha -> 2*pi at d = 2: first Dirichlet eigenvalue (1/2)*(3/2) = 3/4 is distinct from both 0 and 2 on the uncut sphere because the cut has fixed meridian length and imposes vanishing on both faces independently.
+
+2. Theorem 1 (Continuous-Angle Dirichlet Classification, 2 <= d <= 15):
+   - Boundary d = 2: b_0(2) = 1 (alpha_*(2) = pi, hemisphere), F_2(k+1) - F_2(k) = k + 1 = binom(k+1, 1) holds with exact equality at every integer k >= 0 (verified in Lean 4 d2_exact_identity and code/verify_lunes.py).
+   - Boundary d = 15: last dimension in [2, 15]; lo_15 = 721/256 < b_0(15) = 2.8168086..., F(b_0+1)/(15 b_0) = 1.003758... > 1; Lean 4 (dirichlet_cert_d15) certifies all coefficients of P_15(x) and T_15(x) are nonnegative (allNonnegInt), and code/verify_lunes.py independently checks strict positivity through trimmed degrees 29 and 57 (min_coeff(P_15) > 84.49, min_coeff(T_15) > 1.81e5).
+   - Base case k = 0: [F(b_0) - F(0)] / b_0 = 1 = binom(d-1, d-1) holds with exact equality for every d >= 2.
+   - Threshold boundary alpha = alpha_*(d) (b = b_0(d)): equality holds at k = 1 (lambda_1^D = W(1)); for any alpha > alpha_*(d) (b < b_0(d)), strict monotonicity of F(b)/b on (0, infinity) gives F(b)/b < 1 and violates k = 1.
+   - Convexity of F(t) on [0, infinity): for d = 2, F''(t) = 1 > 0; for d >= 3, F is C^1 on [0, infinity) (F'(0) = 0) and smooth on (0, infinity) with F''(t) > 0, so secants increase in both base u >= 0 and step h > 0.
+
+3. Theorem 2 (Exact Dimension Break at d = 16 and All d >= 16):
+   - Boundary d = 16: lo_16 = 12081/4096 < b_0(16) < hi_16 = 6043/2048; since b_0(16) > 1, b_0 + 1 < 2 b_0, so the second cluster is strictly at t = b_0 + 1 (K=1, m=1) with multiplicity d - 1 = 15 and inclusive count D(b_0+1) = 1 + 15 = 16; certified outward upper bound from the rational enclosure is F(hi_16+1)/(16 lo_16) < 0.999757159 < 1, while the 60-digit root ratio is F(b_0+1)/(16 b_0) = 0.9967874119... < 1 (and eigenvalue ratio lambda_16^D / W(16) = 0.99959786... < 1).
+   - Continuity window below alpha_*(d): for each d >= 16, strict inequality F(b_0+1)/(d b_0) < 1 guarantees failure persists for b in [b_0(d), b_0(d) + eps_d), i.e., alpha in (alpha_*(d) - delta_d, alpha_*(d)].
+   - Seam d = 31 to d = 32: d = 16..31 verified individually by exact rational enclosures in Lean 4 (break_cert_all_16_31) and Python; d >= 32 proved uniformly via c = 3/25, Robbins' Stirling bound d! > sqrt(2 pi d)(d/e)^d, rational Taylor bounds exp(2) < 37/5 < 625/84 and exp(25/6) < 65 < (121/25)*sqrt(192), Pade-type log bound ln(1+u) <= u/(1 + (47/100)*u) on [0, 25/121], decreasing majorant H(d) = d/(2w(d)) + 25/56 - ln d, and H(32) < 102875/29736 - 842/243 < 0 (Lean 4 d32_exp2_bound, d32_exp25_6_bound, d32_pade_deriv_pos, d32_H_deriv_pos, d32_H_at32_bound).
+
+4. Theorem 3 (Universal Neumann Polya, All d >= 2, All alpha in (0, 2pi]):
+   - Boundary k = 2 at d = 2, alpha = 2pi (b = 1/2): mu_2^N = (1/2)*(3/2) = 3/4 < 1 = (b * 2! * 1)^1 = W(1); at alpha = pi (b = 1): mu_2^N = 1*2 = 2 = W(1) (equality).
+   - Continuity of piecewise-linear S(t) at integer knots t = n: the K = n term vanishes (n - n = 0), so left and right limits agree at every n >= 0.
+   - Factor pairing boundaries j = 0 and j = d - 1: (n+0)(n+d-1) = n(n+d-1) and (n+d-1)(n+0) = n(n+d-1) hold with equality; verified universally in Lean 4 (factor_pairing, neumann_factor_pairing_bound, neumann_S_eq_binom).
