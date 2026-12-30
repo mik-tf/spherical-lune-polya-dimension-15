@@ -1,8 +1,10 @@
 # Continuous-Angle Spherical Lune Pólya Classification Through Dimension 15 and Universal Neumann Pólya
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774930.svg)](https://doi.org/10.5281/zenodo.25774930)
+
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774930](https://doi.org/10.5281/zenodo.25774930). Preprint. CC BY 4.0.*
 
 Dirichlet Pólya classification on azimuthal spherical lunes $L_\alpha = \{\phi \in (0, \alpha)\} \subset \mathbb{S}^d$ ($d \ge 2$, $\alpha \in (0, 2\pi]$) through dimension 15, exact onset and persistence of the first-mode break at $k = d$ for every $d \ge 16$, and universal Neumann Pólya across all dimensions and opening angles.
 

@@ -2,7 +2,7 @@
 title: "Continuous-Angle Spherical Lune Pólya Classification Through Dimension 15 and Universal Neumann Pólya"
 author: "Michaël Perreault"
 description: "Complete continuous-angle classification of Dirichlet Pólya's conjecture on azimuthal spherical lunes through dimension 15, exact proof of the failure of the first-mode threshold at k = d for every dimension d >= 16, and universal Neumann Pólya across all dimensions d >= 2 and opening angles alpha in (0, 2*pi], certified via exact rational polynomials and Lean 4."
-date: "2026-12-29"
+date: "2026-12-30"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35P20, 58J50, 35J05 (secondary).
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774930](https://doi.org/10.5281/zenodo.25774930). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -360,7 +360,7 @@ The theorems apply specifically to azimuthal spherical lunes $L_\alpha = \{\phi 
 
 # Code and data availability {#sec.data}
 
-The code and data are archived at https://github.com/mik-tf/spherical-lune-polya-dimension-15; the archived DOI is added in version 1.0.1. All verification scripts (`code/verify_lunes.py`), figure generation scripts (`figures/make_figures.py`), standalone Lean 4.36.0 source files (`lean/`), archived check outputs (`results/verify_lunes.txt`, `results/verify_mpmath.txt`, `results/verify_sabotage.txt`, `results/lean_check.txt`, `results/boundary_scan.txt`, `results/SHA256SUMS`), and the plain-language companion introduction (`intro/intro.md`) accompany this manuscript in the repository.
+The code and data are archived at https://github.com/mik-tf/spherical-lune-polya-dimension-15 (DOI: 10.5281/zenodo.25774930). All verification scripts (`code/verify_lunes.py`), figure generation scripts (`figures/make_figures.py`), standalone Lean 4.36.0 source files (`lean/`), archived check outputs (`results/verify_lunes.txt`, `results/verify_mpmath.txt`, `results/verify_sabotage.txt`, `results/lean_check.txt`, `results/boundary_scan.txt`, `results/SHA256SUMS`), and the plain-language companion introduction (`intro/intro.md`) accompany this manuscript in the repository.
 
 # Acknowledgements {#sec.ack}
 
